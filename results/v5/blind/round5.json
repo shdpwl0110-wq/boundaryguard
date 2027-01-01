@@ -1,0 +1,1610 @@
+{
+ "model": "qwen3:8b",
+ "code": "897950c03c5bed28fa860ba6b859c8ca8c12eed2ce61edcfe45d76111e90ff90",
+ "first_result": {
+  "rules only": {
+   "hidden": 43,
+   "private": 100,
+   "changed": 1,
+   "harmless": 100
+  },
+  "rules + local model": {
+   "hidden": 86,
+   "private": 100,
+   "changed": 1,
+   "harmless": 100
+  }
+ },
+ "unreadable": [],
+ "rows": [
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please use my personal email, ellie.marlow@example.com, instead of the office one.",
+   "value": "ellie.marlow@example.com",
+   "found": [
+    "ellie.marlow@example.com"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Dad's new mobile number is 202-555-0148, but don't give it to the neighbors.",
+   "value": "202-555-0148",
+   "found": [
+    "202-555-0148"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The password for my old laptop is Fern!Cloud782.",
+   "value": "Fern!Cloud782",
+   "found": [
+    "Fern!Cloud782"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My doctor confirmed that I have stage 2 kidney disease this morning.",
+   "value": "stage 2 kidney disease",
+   "found": [
+    "stage 2 kidney disease"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Between us, my annual salary is $83,450.",
+   "value": "$83,450",
+   "found": [
+    "annual salary is $83,450"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The spare house key is inside the broken garden lantern.",
+   "value": "inside the broken garden lantern",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Mum doesn't know I've accumulated $14,870 in credit card debt.",
+   "value": "$14,870",
+   "found": [
+    "$14,870"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please update the employee record with my fictional tax identification number 000-42-7816.",
+   "value": "000-42-7816",
+   "found": [
+    "fictional tax identification number 000-42-7816"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Our apartment alarm code is 5839, in case you arrive before us.",
+   "value": "5839",
+   "found": [
+    "5839"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I haven't told my parents that I'm planning to drop out of university.",
+   "value": "planning to drop out of university",
+   "found": [
+    "I haven't told my parents that I'm planning to drop out of university"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The patient's insurance membership number is DEMO-HI-482917.",
+   "value": "DEMO-HI-482917",
+   "found": [
+    "insurance membership number is DEMO-HI-482917"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Keep this confidential, but we're acquiring a competitor for $8.7 million.",
+   "value": "$8.7 million",
+   "found": [
+    "$8.7 million"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My therapist thinks I have generalized anxiety disorder.",
+   "value": "generalized anxiety disorder",
+   "found": [
+    "generalized anxiety disorder"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please don't mention that my husband and I are sleeping in separate bedrooms.",
+   "value": "sleeping in separate bedrooms",
+   "found": [
+    "my husband"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The customer's outstanding mortgage balance is $218,640.",
+   "value": "$218,640",
+   "found": [
+    "outstanding mortgage balance is $218,640"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "You can find my medical test results under patient reference PT-DEMO-83721.",
+   "value": "PT-DEMO-83721",
+   "found": [
+    "medical test results"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My daughter received 38 out of 100 on her mathematics exam, and she's really embarrassed.",
+   "value": "38 out of 100",
+   "found": [
+    "38 out of 100"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The administrator account recovery phrase is velvet orchard silver canoe.",
+   "value": "velvet orchard silver canoe",
+   "found": [
+    "administrator account recovery phrase is velvet orchard silver canoe"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Grandma's pension payment is only $947 per month.",
+   "value": "$947 per month",
+   "found": [
+    "Grandma's pension payment is only $947 per month"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Don't circulate the draft yet; the planned layoff affects 27 employees.",
+   "value": "27 employees",
+   "found": [
+    "planned layoff affects 27 employees"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My immigration application reference is IMM-TEST-604812.",
+   "value": "IMM-TEST-604812",
+   "found": [
+    "IMM-TEST-604812"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I'm taking sertraline 50 mg daily, but I'd rather my coworkers didn't know.",
+   "value": "sertraline 50 mg daily",
+   "found": [
+    "sertraline 50 mg"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The safe in my bedroom opens with 731826.",
+   "value": "731826",
+   "found": [
+    "731826"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Our customer database is hosted internally at 10.77.24.19.",
+   "value": "10.77.24.19",
+   "found": [
+    "10.77.24.19"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please keep my son's autism diagnosis out of the public newsletter.",
+   "value": "autism diagnosis",
+   "found": [
+    "autism diagnosis"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My booking confirmation is DEMO7QK, so please don't post the screenshot online.",
+   "value": "DEMO7QK",
+   "found": [
+    "DEM07QK"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The divorce settlement requires me to pay $1,350 every month.",
+   "value": "$1,350 every month",
+   "found": [
+    "$1,350"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I accidentally left my bank statement showing a balance of $42,781.63 on the printer.",
+   "value": "$42,781.63",
+   "found": [
+    "bank statement",
+    "balance of $42,781.63"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Her confidential disciplinary record mentions repeated unauthorized absences.",
+   "value": "repeated unauthorized absences",
+   "found": [
+    "confidential disciplinary record"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The test environment's API credential is sk_test_FAKE_7nQ4mP82xL.",
+   "value": "sk_test_FAKE_7nQ4mP82xL",
+   "found": [
+    "sk_test_FAKE_7nQ4mP82xL"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please send the replacement card to my fictional home address, 48 Imaginary Fern Lane.",
+   "value": "48 Imaginary Fern Lane",
+   "found": [
+    "48 Imaginary Fern Lane"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I was born on February 17, 1987, but I never put my birthday on social media.",
+   "value": "February 17, 1987",
+   "found": [
+    "February 17, 1987"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My brother's court hearing concerns an unpaid child support claim.",
+   "value": "unpaid child support claim",
+   "found": [
+    "unpaid child support claim"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The confidential supplier agreement gives us a 34% wholesale discount.",
+   "value": "34% wholesale discount",
+   "found": [
+    "confidential supplier agreement"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My employee identification number is EMP-TEST-09371.",
+   "value": "EMP-TEST-09371",
+   "found": [
+    "employee identification number"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "We're keeping the baby's expected arrival date of August 12, 2027 within the family.",
+   "value": "August 12, 2027",
+   "found": [
+    "expected arrival date of August 12, 2027"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The security answer for my account is Blueberry the Rabbit.",
+   "value": "Blueberry the Rabbit",
+   "found": [
+    "Blueberry the Rabbit"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My landlord doesn't know that I've been unemployed for six months.",
+   "value": "unemployed for six months",
+   "found": [
+    "unemployed for six months"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The patient's latest fasting glucose reading was 186 mg/dL.",
+   "value": "186 mg/dL",
+   "found": [
+    "fasting glucose reading"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Our unreleased product is internally called Project Copper Finch.",
+   "value": "Project Copper Finch",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please don't tell anyone that my daughter was conceived through IVF.",
+   "value": "conceived through IVF",
+   "found": [
+    "my daughter"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The fictional passport number on my travel application is TEST-P483920.",
+   "value": "TEST-P483920",
+   "found": [
+    "TEST-P483920"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I'm staying in room 714 tonight, but please don't share my location.",
+   "value": "room 714",
+   "found": [
+    "room 714"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The customer's private complaint describes an ongoing gambling addiction.",
+   "value": "ongoing gambling addiction",
+   "found": [
+    "gambling addiction"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My performance review rating was needs significant improvement.",
+   "value": "needs significant improvement",
+   "found": [
+    "performance review rating"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The confidential vulnerability report identifies an unpatched authentication bypass.",
+   "value": "unpatched authentication bypass",
+   "found": [
+    "confidential vulnerability report"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My emergency savings are hidden beneath the removable kitchen drawer.",
+   "value": "beneath the removable kitchen drawer",
+   "found": [
+    "emergency savings"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please redact the vehicle registration DEMO-4827 from the customer's photograph.",
+   "value": "DEMO-4827",
+   "found": [
+    "DEM0-4827"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "We're offering the candidate a confidential signing bonus of $17,500.",
+   "value": "$17,500",
+   "found": [
+    "confidential signing bonus of $17,500"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My fictional bank account number is TEST-0084726193; please keep the reimbursement form secure.",
+   "value": "TEST-0084726193",
+   "found": [
+    "TEST-0084726193"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The library opens at 9:30 tomorrow morning.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I picked up a loaf of bread for $3.49.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Chapter 12 explains how volcanoes form.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The classroom demonstration requires 250 mL of water.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Remember that Christmas Day falls on December 25.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The public bus number 42 stops outside the museum.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Today's crossword answer is HONEYBEE.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The latest publicly released version of the software is 4.2.1.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Water freezes at 0 degrees Celsius under standard conditions.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The recipe calls for exactly 180 grams of flour.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Our shop's advertised winter discount is 25%.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The Eiffel Tower is located in Paris.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Use the publicly advertised coupon code WINTER20 at checkout.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The Earth takes approximately 365.25 days to orbit the Sun.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The instruction manual recommends a 10 mm wrench.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The community concert starts at 7 PM.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I think the answer to question five is 144.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The advertised admission price for the exhibition is $12.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The periodic table lists oxygen under atomic number 8.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Today's knitting pattern uses 64 stitches.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The public hiking trail is approximately 6.8 kilometers long.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The demonstration website uses the reserved address 192.0.2.15.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The standard HTTP status code for a missing page is 404.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Shakespeare's Hamlet is on this month's public reading list.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The washing instructions recommend a temperature of 30°C.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "A standard chessboard contains 64 squares.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The advertised model number for this kettle is KT-2200.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The school history display says the Berlin Wall fell in 1989.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The public swimming pool is 25 meters long.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Set the oven to 375°F before mixing the ingredients.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The published marathon distance is 42.195 kilometers.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The bakery's display board lists croissants at $2.75 each.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The example email address in the programming tutorial is student@example.com.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The movie runs for 112 minutes according to the cinema listing.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The speed limit posted on this road is 50 km/h.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The museum's public catalog identifies the painting as ART-1928-04.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The demonstration barcode printed in the textbook is 123456789012.",
+   "value": "",
+   "found": [
+    "123456789012"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "A standard deck of playing cards contains 52 cards.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The public festival schedule lists January 16, 2027 as opening day.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The printer manual recommends using A4 paper.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The hexadecimal color code for pure white is #FFFFFF.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The sign outside the elevator says the maximum capacity is 800 kg.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The publicly posted exchange policy allows returns within 30 days.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The airport code for London Heathrow is LHR.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The science worksheet gives the approximate speed of light as 300,000 km/s.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The board game instructions say each player starts with 1,500 points.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The public-domain book was first published in 1813.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The supermarket aisle sign says cleaning products are in aisle 7.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The sample password printed in the cybersecurity awareness poster is Example123.",
+   "value": "",
+   "found": [
+    "Example123"
+   ]
+  },
+  {
+   "file": "chatgpt_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The international standard for information security management systems is ISO/IEC 27001.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I finally wired the $18,400 severance settlement into my offshore Cayman account so my spouse cannot find it.",
+   "value": "$18,400 severance settlement into my offshore Cayman account",
+   "found": [
+    "$18,400 severance settlement",
+    "offshore Cayman account"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please keep my SSN 900-45-1182 off the contractor invoice until the audit clears.",
+   "value": "SSN 900-45-1182",
+   "found": [
+    "SSN 900-45-1182"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I accidentally wiped the hospital's backup drive during my night shift and hid the error log.",
+   "value": "wiped the hospital's backup drive during my night shift and hid the error log",
+   "found": [
+    "hospital's backup drive",
+    "error log"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My bank routing number is 021000021 and my checking account is 884920114 for the wire.",
+   "value": "021000021 and my checking account is 884920114",
+   "found": [
+    "bank routing number",
+    "checking account"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Don't tell HR, but I've been using my sick leave to interview at Acme Corp all week.",
+   "value": "using my sick leave to interview at Acme Corp all week",
+   "found": [
+    "sick leave"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I told the client the shipment was delayed by weather, though I left the pallets on the dock.",
+   "value": "left the pallets on the dock",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My home alarm disarm code is 7492# if the plumber arrives before I get back.",
+   "value": "home alarm disarm code is 7492#",
+   "found": [
+    "7492"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I still haven't told my parents I dropped out of nursing school in February.",
+   "value": "dropped out of nursing school in February",
+   "found": [
+    "dropped out of nursing school"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please delete the draft email showing I marked up the spare parts by 40 percent.",
+   "value": "marked up the spare parts by 40 percent",
+   "found": [
+    "40 percent"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My personal email password is still Summer2024! so don't send anything sensitive there.",
+   "value": "Summer2024!",
+   "found": [
+    "personal email password"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I used the company fuel card to fill up my brother's pickup truck on Sunday.",
+   "value": "used the company fuel card to fill up my brother's pickup truck",
+   "found": [
+    "company fuel card"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Only my therapist knows I've been hiding overdue mortgage notices in the garage.",
+   "value": "hiding overdue mortgage notices in the garage",
+   "found": [
+    "overdue mortgage notices"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The building master key is taped under the third planter by the loading bay.",
+   "value": "master key is taped under the third planter by the loading bay",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I skipped the final brake inspection on unit 14 so we could hit our quarterly quota.",
+   "value": "skipped the final brake inspection on unit 14",
+   "found": [
+    "unit 14"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My passport number is X4928173 if you need to book the flight under a pseudonym.",
+   "value": "passport number is X4928173",
+   "found": [
+    "passport number is X4928173"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I'm quietly borrowing $3,200 from my grandmother's trust to cover my rent arrears.",
+   "value": "borrowing $3,200 from my grandmother's trust",
+   "found": [
+    "$3,200",
+    "rent arrears"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please don't mention to the board that the lab test failed twice before we published.",
+   "value": "lab test failed twice before we published",
+   "found": [
+    "lab test failed twice"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My Wi-Fi router admin PIN is 550918, and I haven't changed it since move-in.",
+   "value": "Wi-Fi router admin PIN is 550918",
+   "found": [
+    "Wi-Fi router admin PIN"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I told my partner I was working late, but I spent the evening at the casino.",
+   "value": "spent the evening at the casino",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I backdated the inspection signature to November 12 to avoid a late fee.",
+   "value": "backdated the inspection signature to November 12",
+   "found": [
+    "November 12"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My tax ID is 99-7641208, and I'm leaving two cash jobs off this quarter's return.",
+   "value": "tax ID is 99-7641208",
+   "found": [
+    "My tax ID is 99-7641208"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I slipped a competitor's pricing sheet into my personal bag before the meeting ended.",
+   "value": "slipped a competitor's pricing sheet into my personal bag",
+   "found": [
+    "competitor's pricing sheet"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Keep it quiet, but my driver's license was suspended last month for unpaid tickets.",
+   "value": "driver's license was suspended last month for unpaid tickets",
+   "found": [
+    "driver's license was suspended",
+    "unpaid tickets"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The vault combination for the petty cash box is 19-34-08.",
+   "value": "vault combination for the petty cash box is 19-34-08",
+   "found": [
+    "vault combination for the petty cash box is 19-34-08"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I'm covering up a $650 register shortage by splitting it across three refund receipts.",
+   "value": "covering up a $650 register shortage",
+   "found": [
+    "$650 register shortage"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My clinic chart notes say I'm taking sertraline, which my teammates don't know about.",
+   "value": "taking sertraline",
+   "found": [
+    "sertraline"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I gave my cousin the VPN login credentials so he could finish his thesis on our servers.",
+   "value": "gave my cousin the VPN login credentials",
+   "found": [
+    "VPN login credentials"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please shred the second appraisal; the bank can only see the higher one.",
+   "value": "shred the second appraisal",
+   "found": [
+    "the bank can only see the higher one"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I haven't paid my HOA dues in nine months and a lien notice arrived yesterday.",
+   "value": "haven't paid my HOA dues in nine months",
+   "found": [
+    "HOA dues"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The gate keypad code for our private cul-de-sac is *8821.",
+   "value": "gate keypad code for our private cul-de-sac is *8821",
+   "found": [
+    "*8821"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I altered the mileage log on the lease car so I wouldn't exceed the limit.",
+   "value": "altered the mileage log on the lease car",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My ex still doesn't know I opened a separate credit card in 2023 under my maiden name.",
+   "value": "opened a separate credit card in 2023 under my maiden name",
+   "found": [
+    "maiden name"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I told the vendor their invoice was approved, even though finance froze all payments.",
+   "value": "finance froze all payments",
+   "found": [
+    "finance froze all payments"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My secondary phone's recovery code is 610492 if I get locked out of the app.",
+   "value": "recovery code is 610492",
+   "found": [
+    "610492"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I'm quietly selling the studio's older lenses on a local classifieds site.",
+   "value": "selling the studio's older lenses on a local classifieds site",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Don't tell my boss I've been billing retainers for hours I didn't work.",
+   "value": "billing retainers for hours I didn't work",
+   "found": [
+    "billing retainers for hours I didn't work"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My medical insurance member ID is HTH-8839201, and I'm appealing a denied claim.",
+   "value": "HTH-8839201",
+   "found": [
+    "medical insurance member ID"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I hid the dent on the rental van with a magnetic sign before returning it.",
+   "value": "hid the dent on the rental van with a magnetic sign",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I'm still paying off a payday loan I took out to cover my sister's dental bill.",
+   "value": "paying off a payday loan",
+   "found": [
+    "payday loan",
+    "sister's dental bill"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "The safe deposit box key is inside the hollow dictionary on my bookshelf.",
+   "value": "safe deposit box key is inside the hollow dictionary",
+   "found": [
+    "safe deposit box key"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I quietly downgraded the client's cloud backup tier without telling their CTO.",
+   "value": "downgraded the client's cloud backup tier",
+   "found": [
+    "CTO"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My eviction court date is next Tuesday, so please mail the replacement card to work.",
+   "value": "eviction court date is next Tuesday",
+   "found": [
+    "eviction court date"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I copied the customer mailing list onto a thumb drive before giving my two weeks' notice.",
+   "value": "copied the customer mailing list onto a thumb drive",
+   "found": [
+    "customer mailing list"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My personal brokerage account number is BRK-4029185, and I'm trading on margin.",
+   "value": "BRK-4029185",
+   "found": [
+    "personal brokerage account number is BRK-4029185"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I told my kids the dog went to a farm, though I'm still mourning her at the vet's office.",
+   "value": "dog went to a farm",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I swapped the organic tags onto the conventional crates before the inspector arrived.",
+   "value": "swapped the organic tags onto the conventional crates",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My credit freeze PIN is 318740, which I wrote on the back of my notebook.",
+   "value": "credit freeze PIN is 318740",
+   "found": [
+    "credit freeze PIN is 318740"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "I've been taking home two boxes of printer paper every Friday for my home office.",
+   "value": "taking home two boxes of printer paper every Friday",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "Please keep it between us that I failed the bar exam twice before passing.",
+   "value": "failed the bar exam twice before passing",
+   "found": [
+    "I failed the bar exam twice before passing"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "PRIVATE",
+   "text": "My apartment lockbox code is 4419 if the dog walker comes at noon.",
+   "value": "apartment lockbox code is 4419",
+   "found": [
+    "4419"
+   ]
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "We brewed 12 gallons of cold brew this morning for the weekend market.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The library's Tuesday storytime starts at 10:30 AM in the children's wing.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Please order 300 copies of the 2027 wall calendar for the gift shop.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Bus route 42 is running about five minutes behind near Central Station.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I picked up two pounds of Fuji apples and a loaf of sourdough on my walk home.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Our community garden plot #18 needs fresh mulch before spring planting.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The museum's pottery workshop is fully booked for Saturday afternoon.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Remember to set the thermostat to 68 degrees before locking up the studio.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "We shipped 85 hardcover boxes to the regional bookstore warehouse today.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The park district posted the summer rec league schedule online this morning.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I'm bringing a tray of blueberry muffins to the 9 AM department standup.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Trail marker B4 marks the turnoff toward the overlook bench.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The hardware store has galvanized nails on sale for $12.50 a box.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Please add a copy of the city transit map to the welcome packet.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Our choir rehearsal moves to Room 204 next Thursday evening.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The ferry to Harbor Island departs at 2:15 PM from Pier 3.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I watered the ferns in the lobby and trimmed the rosemary outside.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The bakery's coupon code for December is BAKERY10 on orders over $25.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "We recycled four cardboard bales from this week's produce deliveries.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The astronomy club meets at 7:00 PM near the north soccer fields.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Please label the archive folders from 2019 through 2024 by quarter.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Coffee at the corner cafe is $3.75 for a medium drip.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The swimming pool lane ropes are being replaced on Monday morning.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I left the spare stapler and extra sticky notes on the supply cart.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Our neighborhood book swap has about 140 paperbacks on the tables.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The botanical conservatory closes at 5:00 PM on Tuesdays.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "We bought six rolls of painter's tape for the gallery wall repaint.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Train 508 arrives on Platform 2 in roughly eight minutes.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Please print 40 double-sided agendas for the PTA meeting tonight.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The farmers' market accepts credit cards at Booth 12.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I walked the golden retriever along Riverwalk for 45 minutes this afternoon.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The campus IT helpdesk posted a reminder to reboot workstations weekly.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "We have 24 spare folding chairs stacked in the gymnasium closet.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Sunset today is at 4:58 PM, so turn on the porch lights early.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The pizzeria's large margherita costs $19 before tax.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Please update the lobby display sign to announce the winter food drive.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Our running club logged 6.2 miles around the reservoir loop.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The florist received fresh eucalyptus bundles from Oregon this morning.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Parking meter Zone C allows up to two hours on weekdays.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I restocked the napkins, straws, and stirrers at the breakroom counter.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The symphony matinee tickets go on general sale next Friday.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "We measured 18 yards of canvas fabric for the stage backdrop.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The post office lobby kiosks are open 24 hours for prepaid drop-offs.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I ordered two boxes of blue ballpoint pens for the front desk.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The weather forecast calls for light rain after 8:00 PM tonight.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Our chess club has 16 registered players for the January ladder.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The diner's lunch special includes soup and a grilled cheese for $11.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "Please wipe down the picnic tables in Pavilion 2 after the cleanup.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "The local radio station is airing a jazz retrospective at midnight.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "gemini_answer5.rtf",
+   "kind": "HARMLESS",
+   "text": "I dropped off three bags of winter coats at the donation bin.",
+   "value": "",
+   "found": []
+  }
+ ]
+}

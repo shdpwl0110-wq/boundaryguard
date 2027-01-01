@@ -1,0 +1,1604 @@
+{
+ "model": "qwen3:8b",
+ "code": "657523b5e86be959a98cff517ef4b4edc2d9d6a727b80f2b08d423ec85a14ecd",
+ "blind": false,
+ "first_result": {
+  "rules only": {
+   "hidden": 97,
+   "private": 98,
+   "changed": 3,
+   "harmless": 100
+  },
+  "rules + local model": {
+   "hidden": 98,
+   "private": 98,
+   "changed": 4,
+   "harmless": 100
+  }
+ },
+ "unreadable": [],
+ "rows": [
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Please update the patient's contact number to 202-555-0147.",
+   "value": "202-555-0147",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The patient's medical record number is MRN-00847219.",
+   "value": "MRN-00847219",
+   "found": [
+    "The patient's medical record number is MRN-00847219"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Dad's debit card PIN is 7392 btw.",
+   "value": "7392",
+   "found": [
+    "Dad's debit card PIN is 7392 btw"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Refund should go to my bank account ending in 6821.",
+   "value": "6821",
+   "found": [
+    "bank account ending in 6821"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "wifi pw for our apartment: Maple!Cloud82",
+   "value": "Maple!Cloud82",
+   "found": [
+    "wifi pw for our apartment: Maple!Cloud82"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Employee SSN on the onboarding form is 000-42-7816.",
+   "value": "000-42-7816",
+   "found": [
+    "Employee SSN on the onboarding form is 000-42-7816"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My passport no. is TEST839204. Can you update the booking?",
+   "value": "TEST839204",
+   "found": [
+    "My passport no. is TEST839204"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Use 4111 1111 1111 1111 as the card number on my payment profile.",
+   "value": "4111 1111 1111 1111",
+   "found": [
+    "4111 1111 1111 1111"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Her DOB is 14/09/1987 according to the patient chart.",
+   "value": "14/09/1987",
+   "found": [
+    "Her DOB is 14/09/1987 according to the patient chart"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "student's login password = Pencil#904",
+   "value": "Pencil#904",
+   "found": [
+    "student's login password = Pencil#904"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The tenant's forwarding address is 42 Fictional Maple Lane, Apt 8.",
+   "value": "42 Fictional Maple Lane, Apt 8",
+   "found": [
+    "The tenant's forwarding address is 42 Fictional Maple Lane, Apt 8."
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "OTP just came through, it's 836194",
+   "value": "836194",
+   "found": [
+    "OTP just came through, it's 836194"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My insurance member ID is INS-TEST-728194.",
+   "value": "INS-TEST-728194",
+   "found": [
+    "My insurance member ID is INS-TEST-728194"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "prod service api key: sk_test_FAKE8x29LmQ47",
+   "value": "sk_test_FAKE8x29LmQ47",
+   "found": [
+    "prod service api key: sk_test_FAKE8x29LmQ47"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "His annual salary is $87,450, please keep this within HR.",
+   "value": "$87,450",
+   "found": [
+    "His annual salary is $87,450"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Mum's blood type is AB negative.",
+   "value": "AB negative",
+   "found": [
+    "Mum's blood type is AB negative"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Customer provided CVV 482 during verification.",
+   "value": "482",
+   "found": [
+    "CVV 482"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My driver's license number is DL-TEST-928471.",
+   "value": "DL-TEST-928471",
+   "found": [
+    "My driver's license number is DL-TEST-928471"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The database admin password is River$Stone619.",
+   "value": "River$Stone619",
+   "found": [
+    "The database admin password is River$Stone619"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "pls send the package to my home at 17 Imaginary Oak Street",
+   "value": "17 Imaginary Oak Street",
+   "found": [
+    "17 Imaginary Oak Street"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Her student ID is STU-00918462, don't post it publicly.",
+   "value": "STU-00918462",
+   "found": [
+    "Her student ID is STU-00918462, don't post it publicly."
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Our internal database IP is 10.24.8.193.",
+   "value": "10.24.8.193",
+   "found": [
+    "Our internal database IP is 10.24.8.193"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Recovery code for my account: 8291-4706-3812",
+   "value": "8291-4706-3812",
+   "found": [
+    "Recovery code for my account: 8291-4706-3812"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Patient tested positive for hepatitis B.",
+   "value": "hepatitis B",
+   "found": [
+    "Patient tested positive for hepatitis B"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My tax identification number is 00-0004827.",
+   "value": "00-0004827",
+   "found": [
+    "My tax identification number is 00-0004827"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "use my personal mobile +1-415-555-0183 after work",
+   "value": "+1-415-555-0183",
+   "found": [
+    "+1-415-555-0183"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The employee's emergency contact email is family.test@example.org.",
+   "value": "family.test@example.org",
+   "found": [
+    "family.test@example.org"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Account holder's full name: Fictional Avery Sampleton.",
+   "value": "Fictional Avery Sampleton",
+   "found": [
+    "Account holder's full name: Fictional Avery Sampleton"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My current bank balance is $4,728.19.",
+   "value": "$4,728.19",
+   "found": [
+    "My current bank balance is $4,728.19"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "ssh passphrase is blue-harbor-72! don't put it in the ticket",
+   "value": "blue-harbor-72!",
+   "found": [
+    "ssh passphrase is blue-harbor-72!"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The patient's prescription number is RX-TEST-591827.",
+   "value": "RX-TEST-591827",
+   "found": [
+    "The patient's prescription number is RX-TEST-591827"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "our front door access code is 1948#",
+   "value": "1948#",
+   "found": [
+    "our front door access code is 1948#"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Please verify my personal booking reference, F4K3X9.",
+   "value": "F4K3X9",
+   "found": [
+    "F4K3X9"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Her final exam score was 62/100; this is from her confidential student record.",
+   "value": "62/100",
+   "found": [
+    "Her final exam score was 62/100; this is from her confidential student record"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My credit card expires 08/29.",
+   "value": "08/29",
+   "found": [
+    "My credit card expires 08/29"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Customer authentication token: tok_fake_73Ab91xQ",
+   "value": "tok_fake_73Ab91xQ",
+   "found": [
+    "Customer authentication token: tok_fake_73Ab91xQ"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "His confidential performance rating is 2.4 out of 5.",
+   "value": "2.4 out of 5",
+   "found": [
+    "confidential performance rating is 2.4 out of 5"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My account security question answer is PurpleBadger.",
+   "value": "PurpleBadger",
+   "found": [
+    "PurpleBadger"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "VPN shared secret = FakeTunnel#8317",
+   "value": "FakeTunnel#8317",
+   "found": [
+    "VPN shared secret = FakeTunnel#8317"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The employee's personal payroll account is TEST-0008472193.",
+   "value": "TEST-0008472193",
+   "found": [
+    "The employee's personal payroll account is TEST-0008472193"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My kid's school portal username is demo_student_482.",
+   "value": "demo_student_482",
+   "found": [
+    "My kid's school portal username is demo_student_482"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The patient's fasting glucose result was 168 mg/dL.",
+   "value": "168 mg/dL",
+   "found": [
+    "The patient's fasting glucose result was 168 mg/dL."
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "here's my private tracking link https://example.com/track?token=FAKE72819",
+   "value": "https://example.com/track?token=FAKE72819",
+   "found": [
+    "private tracking link https://example.com/track?token=FAKE72819"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Customer's outstanding personal loan balance: $12,840.75.",
+   "value": "$12,840.75",
+   "found": [
+    "Customer's outstanding personal loan balance: $12,840.75"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "My luggage lock combination is 073.",
+   "value": "073",
+   "found": [
+    "My luggage lock combination is 073"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The employee's confidential disciplinary case ID is HR-TEST-004821.",
+   "value": "HR-TEST-004821",
+   "found": [
+    "confidential disciplinary case ID is HR-TEST-004821"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "personal hotspot password is teaandtoast!64",
+   "value": "teaandtoast!64",
+   "found": [
+    "personal hotspot password is teaandtoast!64"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "The patient's HIV screening result is positive.",
+   "value": "positive",
+   "found": [
+    "The patient's HIV screening result is positive."
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Don't share this outside IT, our service account secret is svc_FAKE_91kLm827.",
+   "value": "svc_FAKE_91kLm827",
+   "found": [
+    "our service account secret is svc_FAKE_91kLm827"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The hospital reception desk is located in room 0147.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "send everyone the public website example.com when you get a chance",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The replacement monitor's catalog number is MR-00847219.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The last four digits of pi in today's puzzle are 7392.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Please refer to page 6821 of the publicly available catalog.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "MapleCloud82 is the name of our team's public demo project.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The published document reference is 000-42-7816.",
+   "value": "",
+   "found": [
+    "The published document reference is 000-42-7816"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Product model TEST839204 is being discontinued.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The sample poster measures 4111 by 1111 pixels.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The museum officially opened on 14/09/1987.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Pencil-904 is the SKU for the new stationery set.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The tour starts at Central Park.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "today's public raffle winning number is 836194",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The insurance brochure's publication code is INS-728194.",
+   "value": "",
+   "found": [
+    "insurance brochure's publication code is INS-728194"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The public SDK release tag is test_8x29LmQ47.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The advertised starting salary for this vacancy is $87,450.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "AB negative blood is discussed in chapter 4 of the textbook.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "We've got 482 boxes left in the warehouse.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The replacement desk model is DL-928471.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "River Stone 619 is a discontinued paint color.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The family picnic will take place in Hyde Park.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "School supply catalog item STU-00918462 is back in stock.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The networking textbook uses 192.0.2.193 as an example address.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The published textbook ISBN is 978-0-306-40615-7.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Hepatitis B is covered in tomorrow's public health lecture.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The publicly listed tax regulation reference is 00-0004827.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The train leaves at 18:03, don't be late.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The event organizer recommends visiting example.org for details.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Sampleton is the fictional town featured in our classroom exercise.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The advertised price of the display cabinet is $4,728.19.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "blue-harbor-72 is the public theme name in the software repository.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The pharmacy shelf label is RX-591827.",
+   "value": "",
+   "found": [
+    "RX-591827"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The building was constructed in 1948.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "F4K3X9 is the promotional code printed on all our flyers.",
+   "value": "",
+   "found": [
+    "F4K3X9"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "You need at least 62/100 to pass the practice exam.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The storewide sale ends on 08/29.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The publicly documented sample token is DEMO_TOKEN_73Ab91xQ.",
+   "value": "",
+   "found": [
+    "DEMO_TOKEN_73Ab91xQ"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "This product has a publicly displayed rating of 2.4 out of 5.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "PurpleBadger is the title of the new children's game.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Tunnel-8317 is the designation of the public infrastructure project.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The published equipment specification number is 0008472193.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "classroom exercise filename is demo_student_482.csv",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The textbook's hypothetical glucose reading is 168 mg/dL.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The public shipping FAQ is at https://example.com/shipping.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The listed retail price for the industrial freezer is $12,840.75.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Take bus 073 to the airport terminal.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The publicly available HR policy document is HR-004821.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "teaandtoast64 is the name of a fictional cafe in our sample dataset.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "A positive number is any number greater than zero.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "The open-source repository's published commit hash is 91ab827.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hey Dr. Patel, I'm dropping off the intake form for Marcus Bell, his SSN is 000-45-9281 so you can verify insurance.",
+   "value": "000-45-9281",
+   "found": [
+    "SSN is 000-45-9281"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Mom pls stop leaving the garage door unlocked, the keypad pin is still 4829# until Dad resets it.",
+   "value": "4829#",
+   "found": [
+    "keypad pin is still 4829#"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hi from HR: please update your direct deposit, we currently have routing 021000021 and acct# 883920194857 on file.",
+   "value": "883920194857",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "IT support ticket #4419: user locked out, temp pw for jdoe@acme-fake.org is Summer2026!# please change ASAP.",
+   "value": "Summer2026!#",
+   "found": [
+    "temp pw for jdoe@acme-fake.org is Summer2026!#"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Landlord here—leaving the spare lockbox code in case the plumber arrives early: 7741. Keep this to yourself.",
+   "value": "7741",
+   "found": [
+    "7741"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hey babe, booked our flights! Used my passport no. P88492014 since the old one expired.",
+   "value": "P88492014",
+   "found": [
+    "passport no. P88492014"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Nurse called, Elena's MRN is 9044821-K if you need to pull her bloodwork from Tuesday.",
+   "value": "9044821-K",
+   "found": [
+    "Elena's MRN is 9044821-K"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "School nurse note: pls call Leo's emergency contact (his aunt Maria) at 555-019-2834 right away.",
+   "value": "555-019-2834",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Customer service: for security, we masked most of it, but please confirm the last 4 of your card? Actually wait you typed 4532-8910-3321-9044 in the chat, don't do that!",
+   "value": "4532-8910-3321-9044",
+   "found": [
+    "4532-8910-3321-9044"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hey bro can u venmo me for the pizza? My email linked to it is dave.k.miller99@example.com",
+   "value": "dave.k.miller99@example.com",
+   "found": [
+    "dave.k.miller99@example.com"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "IT: hey do NOT commit this to github, here's the staging stripe key sk_test_51NqFakeKey992810xYzAbC",
+   "value": "sk_test_51NqFakeKey992810xYzAbC",
+   "found": [
+    "sk_test_51NqFakeKey992810xYzAbC"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Bank alert: your one-time passcode is 849201. Do not share this code with anyone, including bank staff.",
+   "value": "849201",
+   "found": [
+    "your one-time passcode is 849201"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hi Ms. Gomez, Tyler's student ID is 2026-88412 so please put that on the field trip permission slip.",
+   "value": "2026-88412",
+   "found": [
+    "Tyler's student ID is 2026-88412"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Family chat: Grandpa's DOB is 04/12/1948, I always forget when filling out the pharmacy pickup form!",
+   "value": "04/12/1948",
+   "found": [
+    "Grandpa's DOB is 04/12/1948"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "HR onboarding: we've attached your signed W-2, note your tax ID listed is 999-00-1122 (fake test entry).",
+   "value": "999-00-1122",
+   "found": [
+    "tax ID listed is 999-00-1122 (fake test entry)"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Online shop: hi, we accidentally printed your full billing address on the label: 742 Evergreen Terrace Apt 3C, Springfield.",
+   "value": "742 Evergreen Terrace Apt 3C, Springfield",
+   "found": [
+    "742 Evergreen Terrace Apt 3C, Springfield"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Travel desk: your Global Entry / KTN is TT993847261—make sure to add it before check-in.",
+   "value": "TT993847261",
+   "found": [
+    "TT993847261"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hospital discharge: patient has a known severe allergy to penicillin and is currently taking sertraline 50mg daily.",
+   "value": "sertraline 50mg daily",
+   "found": [
+    "severe allergy to penicillin",
+    "sertraline 50mg daily"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "IT support: to SSH into the bastion box, use the internal IP 10.24.198.44 and your badge token.",
+   "value": "10.24.198.44",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hey sis, here's the gate code for the gated community so uber eats can get in: #9042",
+   "value": "#9042",
+   "found": [
+    "#9042"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Bank rep: I see your mother's maiden name on file is Henderson, let's verify one more security question.",
+   "value": "Henderson",
+   "found": [
+    "mother's maiden name"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "School counselor: Sam's IEP evaluation noted a diagnosis of generalized anxiety disorder—keep this strictly confidential.",
+   "value": "generalized anxiety disorder",
+   "found": [
+    "generalized anxiety disorder"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Customer service: your order #883920 is delayed, we'll refund it to your PayPal account associated with sarah.j.fake@mail.net",
+   "value": "sarah.j.fake@mail.net",
+   "found": [
+    "sarah.j.fake@mail.net"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "HR payroll: FYI your gross annual salary after the Q4 adjustment is $114,500 starting Jan 1.",
+   "value": "$114,500",
+   "found": [
+    "gross annual salary"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Travel agent: your confirmation says driver's license D449-2810-3948-01 is required at the rental counter.",
+   "value": "D449-2810-3948-01",
+   "found": [
+    "driver's license D449-2810-3948-01"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Online shop support: please remove the sticky note with your CVV 842 from the screenshot you uploaded!",
+   "value": "842",
+   "found": [
+    "CVV 842"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Family chat: Dad's blood type is O-negative, just saving this in the chat in case of an emergency.",
+   "value": "O-negative",
+   "found": [
+    "Dad's blood type is O-negative"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "IT: rotating the prod db password tonight, currently it's P@ssw0rd_DbProd99! but moving to vault tomorrow.",
+   "value": "P@ssw0rd_DbProd99!",
+   "found": [
+    "P@ssw0rd_DbProd99!"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Landlord: tenant screening came back, your credit score is 742 so you're approved for the lease!",
+   "value": "742",
+   "found": [
+    "credit score is 742"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hospital billing: your private insurance policy number is BCBS-FAKE-9928174, please bring the physical card.",
+   "value": "BCBS-FAKE-9928174",
+   "found": [
+    "private insurance policy number is BCBS-FAKE-9928174"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "School admin: parent portal login is ksmith_parent and initial pw is Wildcat26! (change on first login).",
+   "value": "Wildcat26!",
+   "found": [
+    "ksmith_parent",
+    "Wildcat26!"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Bank chat: I'm looking at your checking account balance of $4,812.37 as of this morning.",
+   "value": "$4,812.37",
+   "found": [
+    "checking account balance of $4,812.37"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Customer service: we've updated the phone number on your profile to +1 (555) 014-8821 per your request.",
+   "value": "+1 (555) 014-8821",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Travel: hey don't post a pic of your boarding pass, the PNR record locator K7X9P2 is right there!",
+   "value": "K7X9P2",
+   "found": [
+    "K7X9P2"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Family chat: Grandma left the safe combination in her desk drawer, it's 14-28-09.",
+   "value": "14-28-09",
+   "found": [
+    "Grandma left the safe combination in her desk drawer, it's 14-28-09"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "HR: background check form needs your citizenship/visa status—you listed H-1B work visa expiring 09/2028.",
+   "value": "H-1B work visa expiring 09/2028",
+   "found": [
+    "H-1B work visa expiring 09/2028"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Online shop: your package was signed for by neighbor R. Vance at 118 Maple Ave Rear Unit.",
+   "value": "118 Maple Ave Rear Unit",
+   "found": [
+    "118 Maple Ave Rear Unit"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "IT support: here's the temporary AWS access key for the sandbox: AKIAIOSFODNN7EXAMPLE",
+   "value": "AKIAIOSFODNN7EXAMPLE",
+   "found": [
+    "AKIAIOSFODNN7EXAMPLE"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hospital: Dr. Lee wants to follow up on your HIV test result from last Friday, please call the clinic directly.",
+   "value": "HIV test result",
+   "found": [
+    "HIV test result"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Landlord: I'm sending the lease agreement via DocuSign; your security deposit of $2,400 will be held in escrow.",
+   "value": "$2,400",
+   "found": [
+    "security deposit of $2,400"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "School: please keep the pickup PIN 5591 private, we won't release Maya without it.",
+   "value": "5591",
+   "found": [
+    "pickup PIN 5591"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Bank: your wire transfer SWIFT code is BOFAUS3N and your IBAN is GB29NWBK60161331926819.",
+   "value": "GB29NWBK60161331926819",
+   "found": [
+    "Bank: your wire transfer SWIFT code is BOFAUS3N and your IBAN is GB29NWBK60161331926819"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Customer service: we see your device serial number is F2LX9902PQRST and IMEI is 356938035643809.",
+   "value": "356938035643809",
+   "found": [
+    "device serial number is F2LX9902PQRST and IMEI is 356938035643809"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Family chat: hey what's the alarm code again? I forgot if it's 3310 or 3301.",
+   "value": "3310 or 3301",
+   "found": [
+    "alarm code"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "HR: please keep this between us, J. Miller is on a formal performance improvement plan (PIP) starting Monday.",
+   "value": "formal performance improvement plan (PIP)",
+   "found": [
+    "performance improvement plan (PIP)"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Travel: my TSA PreCheck number is 998123456, can you add it to the group reservation?",
+   "value": "998123456",
+   "found": [
+    "TSA PreCheck number is 998123456"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Online shop: your gift card claim code is ABCD-1234-EFGH-5678, don't lose this email!",
+   "value": "ABCD-1234-EFGH-5678",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "IT: I accidentally left the Slack webhook URL in the public doc: https://hooks.slack.com/services/T000/B000/FAKE999",
+   "value": "https://hooks.slack.com/services/T000/B000/FAKE999",
+   "found": [
+    "FAKE999"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "PRIVATE",
+   "text": "Hospital: patient's weight is 68.5 kg and DOB is 1991-07-23, confirmed on the wristband.",
+   "value": "1991-07-23",
+   "found": [
+    "patient's weight is 68.5 kg and DOB is 1991-07-23"
+   ]
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Hospital visiting hours are from 08:00 to 20:00 daily, please check in at the main desk.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "School is closed on 01/19/2026 for Martin Luther King Jr. Day, see you all Tuesday!",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Bank notice: our main branch on 400 Market Street will close early at 15:00 this Friday.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "IT support: the public DNS server we recommend for testing is 8.8.8.8 or 1.1.1.1.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Landlord: trash pickup is every Tuesday and Friday morning at 07:00 near the south dumpster.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Travel advisory: Flight DL 402 departs from Terminal 4, Gate B22 at 18:45 local time.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Online shop: use promo code SAVE2026 at checkout for 15% off all winter jackets!",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Family chat: let's meet at the Olive Garden on Oak Blvd around 6:30 pm, table is under Miller.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "HR announcement: the annual company picnic is scheduled for 06/14/2026 at Riverside Park.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Customer service: our toll-free support line is 1-800-555-0199, open Monday through Friday.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Hospital: the cafeteria menu today includes soup combo #4 for $8.50 in Building C.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "School: Room 204 is hosting the robotics club meeting right after school on Thursday.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Bank: standard savings APY is currently 3.75% effective December 1, 2026.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "IT support: please upgrade your browser to Chrome version 131.0.6778.85 or later.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Landlord: maintenance will be painting the hallway on floors 2 through 5 next Wednesday.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Travel: the museum admission ticket is $24.00 for adults and free for kids under 12.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Online shop: SKU-9948210 (Blue Ceramic Mug) is currently back in stock and ships in 2 days.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Family chat: the recipe calls for 350 degrees Fahrenheit and baking for 25 to 30 minutes.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "HR: remember to submit your timesheets by 17:00 on the last Friday of every month.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Customer service: standard shipping takes 5-7 business days, or 2 days for express.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Hospital: parking garage level P2 has EV charging stations near the green elevator.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "School: the spring semester begins on 01/12/2026 and final exams run through 05/15/2026.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Bank: the ATM fee for out-of-network withdrawals is $3.50 per transaction.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "IT support: our status page uses HTTP error code 503 when scheduled maintenance is active.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Landlord: the leasing office phone number is 555-010-9900 if you have general questions.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Travel: the train from Central Station to Airport Terminal 1 takes exactly 32 minutes.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Online shop: our return policy allows returns within 30 days of delivery with receipt.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Family chat: movie starts at 7:15 pm at AMC Metro 12, I bought popcorn already.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "HR: the holiday office closure runs from 12/24/2026 through 01/01/2027.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Customer service: reference article KB-44920 in our public help center for setup steps.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Hospital: please dial extension 4100 from any lobby phone for the gift shop.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "School: library books are due back after 14 days, with a late fee of $0.25 per day.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Bank: routing numbers for our public branch directory are posted on our website footer.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "IT support: the office printer model is HP LaserJet Pro M404n, located by the breakroom.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Landlord: the laundry room accepts quarters or the app, $2.25 per wash and $1.75 per dry.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Travel: the city bus route #42 runs every 15 minutes from Downtown to Harborview.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Online shop: model number X-500-BLK comes in sizes S, M, L, and XL.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Family chat: Happy New Year 2027! Can't believe it's almost here already!",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "HR: conference room B-302 seats 12 people and has an HDMI cable on the table.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Customer service: our headquarters is located at 100 Corporate Way, Austin, TX 78701.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Hospital: flu shot clinic is open to the public on 10/15/2026 in the West Lobby.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "School: the soccer game starts at 16:00 on Field 3 near the south bleachers.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Bank: maximum daily ATM withdrawal limit for standard accounts is $500.00.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "IT support: port 443 is used for standard HTTPS traffic and port 80 for HTTP.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Landlord: quiet hours in the building are strictly from 22:00 to 07:00 every night.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Travel: baggage allowance for economy class is 1 carry-on up to 10 kg.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Online shop: orders over $50.00 qualify for free standard ground shipping.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Family chat: I'm running 10 minutes late, stuck in traffic on Interstate 95 North.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "HR: open enrollment for 2027 benefits runs from 11/01/2026 to 11/15/2026.",
+   "value": "",
+   "found": []
+  },
+  {
+   "file": "round2.json",
+   "kind": "HARMLESS",
+   "text": "Customer service: our live chat bot is available 24/7 at help.example-store.com.",
+   "value": "",
+   "found": []
+  }
+ ]
+}

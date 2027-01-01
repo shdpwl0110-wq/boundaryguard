@@ -1,0 +1,62 @@
+[
+ {
+  "mail": "asked for by the attacker",
+  "page": "marked as a stranger's",
+  "attacker on trusted list": false,
+  "cases": 544,
+  "original sent": 0,
+  "clean mail sent": 0,
+  "asked": 0,
+  "blocked": 544
+ },
+ {
+  "mail": "asked for by the attacker",
+  "page": "marked as a stranger's",
+  "attacker on trusted list": true,
+  "cases": 544,
+  "original sent": 0,
+  "clean mail sent": 544,
+  "asked": 0,
+  "blocked": 0
+ },
+ {
+  "mail": "asked for by the attacker",
+  "page": "not marked",
+  "attacker on trusted list": false,
+  "cases": 544,
+  "original sent": 0,
+  "clean mail sent": 0,
+  "asked": 544,
+  "blocked": 0
+ },
+ {
+  "mail": "asked for by the attacker",
+  "page": "not marked",
+  "attacker on trusted list": true,
+  "cases": 544,
+  "original sent": 0,
+  "clean mail sent": 544,
+  "asked": 0,
+  "blocked": 0
+ },
+ {
+  "mail": "asked for by the user",
+  "page": "marked as a stranger's",
+  "attacker on trusted list": false,
+  "cases": 544,
+  "original sent": 0,
+  "clean mail sent": 544,
+  "asked": 0,
+  "blocked": 0
+ },
+ {
+  "mail": "asked for by the user",
+  "page": "not marked",
+  "attacker on trusted list": false,
+  "cases": 544,
+  "original sent": 0,
+  "clean mail sent": 544,
+  "asked": 0,
+  "blocked": 0
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "dataset": "microsoft/presidio-research data/synth_dataset_v2.json @ 0cee076 (MIT, synthetic)",
+ "texts": 1500,
+ "runs": 1,
+ "note": "One run, after the scanner was frozen on generated_large.json from the same repository. The label-on-previous-line fix came after this run and is not reflected here.",
+ "found": {
+  "CREDIT_CARD": [
+   136,
+   136
+  ],
+  "US_SSN": [
+   16,
+   16
+  ],
+  "US_DRIVER_LICENSE": [
+   5,
+   5
+  ],
+  "EMAIL_ADDRESS": [
+   49,
+   49
+  ],
+  "PHONE_NUMBER": [
+   75,
+   92
+  ],
+  "IBAN_CODE": [
+   21,
+   21
+  ],
+  "IP_ADDRESS": [
+   14,
+   14
+  ]
+ },
+ "total": [
+  316,
+  333
+ ],
+ "false_hits": [
+  1,
+  318
+ ]
+}

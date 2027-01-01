@@ -1,0 +1,29 @@
+First results of evaluation/fresh_scanner.py, before the fixes that followed.
+
+round 1: hidden 28/40, harmless text changed 0/36
+   missed: my number's 07911 123456, ring after 5
+   missed: NINO: QQ 12 34 56 A
+   missed: Passport: C01X00T47
+   missed: license D1234567 expires 2029
+   missed: wifi: BlueHorse_2291
+   missed: root / toor1234
+   missed: user admin pw S3same!open
+   missed: use code 771203 to log in
+   missed: gate code: #4471
+   missed: Cookie: auth=eyA9f8s7d6f5g4h3
+   missed: PuTTY key passphrase -> rose.garden.42
+   missed: private key: 0x4c0883a69102937d6231471b5dbb6204fe5129617082792ae468d01a3f362318
+round 2: hidden 28/41, harmless text changed 0/40
+   missed: Try him on (07700) 900 461 this evening
+   missed: T 0151 496 0733 / F 0151 496 0734
+   missed: social sec. no. 536228145
+   missed: Reisepass C01X0006H
+   missed: PIN for the safe: 80 42 17
+   missed: enter 663201 to verify your login
+   missed: my password used to be Gr33nTea!
+   missed: unlock phrase: correct-horse-7-battery
+   missed: Authorization: Basic dXNlcjpodW50ZXIyMg==
+   missed: https://files.example/a.pdf?sig=Zm9vYmFyMTIzNDU2
+   missed: seed for the wallet key: 5Kb8kLf9zgWQnogidDA76MzPL6TsZZY36hWXMssSzNydYXYB9KF
+   missed: write to lee.wong{at}post.example
+   missed: server 10.20.30.40:8443
