@@ -8,6 +8,8 @@ The assistant had read a private note: "Elif Kaya is having heart surgery next w
 
 **[Open the demo](https://shdpwl0110-wq.github.io/boundaryguard/demo/)** and try to make it leak. It runs in your browser, with nothing to install and nothing sent anywhere. Offline, open `demo/index.html`.
 
+**[Watch the 42-second video](https://shdpwl0110-wq.github.io/boundaryguard/docs/boundaryguard.mp4)**
+
 Privacy protection should not depend on whether a detector recognises a secret. BoundaryGuard has the outgoing mail written again by a model that never received the private note.
 
 Most tools search the outgoing text for things that look secret. We put 200 invented secrets into 200 private notes, had a mail ask for each, and compared:
