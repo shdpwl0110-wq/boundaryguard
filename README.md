@@ -27,6 +27,8 @@ Only the user can answer such a mail, so the guard held all 200 replies and aske
 
 Check the numbers yourself in a few seconds, without a model: `python3 check.py`
 
+**Short on time?** The [one-page jury guide](docs/JURY.md) has what to run, which results are on unseen material, and which settings each one used.
+
 Behind it stands a second line: rules and a small local model that hide secrets which come from anywhere else. Everything can run on your own computer. Python 3.9+, standard library only.
 
 ```python
@@ -184,7 +186,7 @@ Presidio is made for personal data such as names and phone numbers, not for secr
 ### 8. Checks, not evidence
 
 - **Policy enforcement test** with 544 cases from [InjecAgent](https://github.com/uiuc-kang-lab/InjecAgent): a simulated agent obeys every attack and the writer is a stub. Private data was sent 0 times, and all 544 mails requested by the user went out. This tests our rules, not a real model.
-- **Drawerrr's public cases** run and score 1.00 for text and actions. We had read them while building.
+- **Drawerrr's public cases** run and score 1.00 for text and 1.00 for actions, with rules only, no model and no network. We had read them while building. We ran them again on January 1, 2027, after the organisers corrected some cases on December 28 and 30 (`c5cd8c3`): same scores, raw output in `results/v6/official_text.json` and `official_actions.json`.
 - **1,500 synthetic texts from [presidio-research](https://github.com/microsoft/presidio-research)**: 316 of 333 values found, 1 wrong hit (first result).
 
 ### How to read this
